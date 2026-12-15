@@ -1,0 +1,82 @@
+{
+  "brand": {
+    "name": "Wasl Al Dhafra",
+    "tagline": "From the grower's hands to your home"
+  },
+  "skip": "Skip to content",
+  "actions": {
+    "signIn": "Sign in",
+    "signInRegister": "Sign in / Register",
+    "signOut": "Sign out",
+    "dashboard": "My workspace",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "switchLanguage": "Switch language",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close"
+  },
+  "roles": {
+    "admin": "Administrator",
+    "farmer": "Farmer",
+    "customer": "Customer"
+  },
+  "nav": {
+    "public": {
+      "home": "Home",
+      "farms": "Discover farms",
+      "products": "Products",
+      "events": "Events and experiences",
+      "about": "About Wasl"
+    },
+    "farmer": {
+      "overview": "Overview",
+      "farm": "My farm",
+      "produce": "My produce",
+      "inventory": "Inventory",
+      "orders": "Orders",
+      "customers": "Customers",
+      "analytics": "Analytics",
+      "settings": "Settings"
+    },
+    "customer": {
+      "home": "Home",
+      "discover": "Discover",
+      "products": "Products",
+      "following": "Followed farms",
+      "orders": "My orders",
+      "events": "Events and experiences",
+      "passport": "My passport",
+      "settings": "Settings"
+    },
+    "admin": {
+      "overview": "Overview",
+      "applications": "Farmer applications",
+      "farmers": "Farmers",
+      "customers": "Customers",
+      "products": "Products",
+      "orders": "Orders",
+      "events": "Events and experiences",
+      "analytics": "Platform analytics",
+      "settings": "Settings"
+    }
+  },
+  "dev": {
+    "banner": "Development mode: demo accounts and sample data, not real.",
+    "viewingAs": "Viewing as",
+    "signedOut": "Signed out"
+  },
+  "placeholder": {
+    "title": "This screen is coming soon",
+    "body": "It is built in Stage {{stage}} of the project."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "The page you're looking for doesn't exist or has moved.",
+    "action": "Back to home"
+  },
+  "footer": {
+    "note": "Connecting Al Dhafra's growers with the people who enjoy their produce."
+  },
+  "loading": "Loading…"
+}

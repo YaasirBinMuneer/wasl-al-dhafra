@@ -1,0 +1,24 @@
+{
+  "home": {
+    "title": "From the grower's hands to your home.",
+    "subtitle": "Wasl connects Al Dhafra's farmers with the people who buy, visit and support their produce.",
+    "ctaFarms": "Discover farms",
+    "ctaProducts": "Browse products",
+    "markFarm": "The farm",
+    "markHome": "Your table",
+    "features": {
+      "know": {
+        "title": "Know your farm",
+        "body": "Follow producers across Al Dhafra and hear when new harvests arrive."
+      },
+      "scan": {
+        "title": "Scan the box",
+        "body": "Every QR code leads to the product, the farm behind it and how to order more."
+      },
+      "passport": {
+        "title": "Collect your stamps",
+        "body": "Scans, orders and visits become stamps in your Wasl passport."
+      }
+    }
+  }
+}

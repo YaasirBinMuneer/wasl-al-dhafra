@@ -1,0 +1,25 @@
+{
+  "categories": {
+    "dates": "Dates",
+    "vegetables": "Vegetables",
+    "fruits": "Fruits",
+    "dairy": "Dairy",
+    "honey": "Honey and syrups",
+    "herbs": "Herbs",
+    "other": "Other"
+  },
+  "units": {
+    "kg": "kg",
+    "box": "box",
+    "piece": "piece",
+    "bunch": "bunch",
+    "liter": "litre",
+    "jar": "jar"
+  },
+  "availability": {
+    "available": "In stock",
+    "low": "Low stock",
+    "out": "Unavailable"
+  },
+  "yearRound": "Year-round"
+}

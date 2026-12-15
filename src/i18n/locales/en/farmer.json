@@ -1,0 +1,133 @@
+{
+  "produce": {
+    "title": "My produce",
+    "add": "Add product",
+    "search": "Search products",
+    "filters": {
+      "status": "Status",
+      "active": "Active",
+      "archived": "Archived",
+      "all": "All",
+      "category": "Category",
+      "allCategories": "All categories"
+    },
+    "empty": {
+      "title": "No products yet",
+      "body": "Add your first product to get a QR code you can print for the box.",
+      "noMatchTitle": "No products match",
+      "noMatchBody": "Try a different search or filter."
+    },
+    "card": {
+      "edit": "Edit",
+      "qr": "QR code",
+      "archive": "Archive",
+      "restore": "Restore",
+      "archivedBadge": "Archived",
+      "season": "Season"
+    },
+    "form": {
+      "addTitle": "Add product",
+      "editTitle": "Edit product",
+      "name": "Product name",
+      "description": "Description",
+      "variety": "Variety",
+      "category": "Category",
+      "unit": "Unit",
+      "price": "Price (AED)",
+      "quantity": "Starting quantity",
+      "threshold": "Low-stock alert at",
+      "thresholdHint": "You'll see a low-stock warning at or below this amount.",
+      "available": "Available to order",
+      "season": "Season",
+      "seasonHint": "Select the months it's available. Leave empty for year-round.",
+      "photo": "Photo",
+      "photoChoose": "Choose photo",
+      "photoRemove": "Remove photo",
+      "langEn": "English",
+      "langAr": "Arabic",
+      "bilingualHint": "Fill in at least one language. The other is filled in automatically when missing."
+    },
+    "errors": {
+      "nameRequired": "Enter a name in at least one language.",
+      "priceInvalid": "Enter a price of 0 or more.",
+      "quantityInvalid": "Enter a quantity of 0 or more.",
+      "thresholdInvalid": "Enter an alert level of 0 or more.",
+      "photoInvalid": "Choose an image file.",
+      "saveFailed": "We couldn't save this. Try again.",
+      "loadFailed": "We couldn't load your products."
+    }
+  },
+  "qr": {
+    "title": "QR code",
+    "intro": "Print this code and attach it to the box. Scanning it opens the public product page.",
+    "none": "This product has no active code.",
+    "link": "Public link",
+    "copy": "Copy link",
+    "copied": "Link copied",
+    "download": "Download image",
+    "print": "Print",
+    "regenerate": "Create new code",
+    "regenerateNote": "A new code doesn't break printed ones. They keep working until you deactivate them.",
+    "codes": "Codes",
+    "active": "Active",
+    "revoked": "Deactivated",
+    "deactivate": "Deactivate",
+    "activate": "Activate",
+    "created": "Created {{date}}",
+    "printCaption": "Scan to see the product and the farm"
+  },
+  "inventory": {
+    "title": "Inventory",
+    "tabs": {
+      "stock": "Stock",
+      "history": "History"
+    },
+    "filters": {
+      "all": "All",
+      "low": "Low stock",
+      "out": "Unavailable"
+    },
+    "columns": {
+      "product": "Product",
+      "quantity": "Quantity",
+      "status": "Status",
+      "updated": "Last updated",
+      "actions": "Actions",
+      "date": "Date",
+      "change": "Change",
+      "after": "Quantity after",
+      "reason": "Reason",
+      "note": "Note"
+    },
+    "adjust": "Adjust stock",
+    "markUnavailable": "Mark unavailable",
+    "markAvailable": "Mark available",
+    "adjustForm": {
+      "title": "Adjust stock",
+      "current": "Current quantity",
+      "add": "Add stock",
+      "remove": "Remove stock",
+      "amount": "Amount",
+      "reason": "Reason",
+      "note": "Note (optional)",
+      "result": "New quantity",
+      "tooMuch": "You can't remove more than the current quantity.",
+      "amountInvalid": "Enter an amount above 0."
+    },
+    "reasons": {
+      "initial": "Starting stock",
+      "restock": "Restock",
+      "sale": "Sale",
+      "adjustment": "Correction",
+      "spoilage": "Spoilage or loss"
+    },
+    "empty": {
+      "title": "No products to track yet",
+      "body": "Add products in My produce and their stock will appear here.",
+      "noMatch": "No products in this group."
+    },
+    "allProducts": "All products",
+    "showMore": "Show more",
+    "noMovements": "No stock changes yet."
+  }
+}

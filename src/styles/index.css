@@ -1,0 +1,69 @@
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'IBM Plex Sans', 'IBM Plex Sans Arabic', ui-sans-serif, system-ui, sans-serif;
+
+  --color-paper: #faf5ea;
+  --color-surface: #fffdf8;
+  --color-line: #e8ddc6;
+  --color-ink: #3b2a1a;
+  --color-muted: #7a6a55;
+  --color-gold: #b07a2a;
+  --color-gold-dark: #8f6120;
+  --color-gold-deeper: #744d18;
+  --color-gold-soft: #f3e6c8;
+  --color-palm: #3f6638;
+  --color-palm-soft: #e4eedf;
+  --color-amber-ink: #7a5206;
+  --color-amber-soft: #f8ecd0;
+  --color-clay: #9f3b2e;
+  --color-clay-soft: #f6e2de;
+
+  --radius-card: 1rem;
+  --shadow-card: 0 1px 2px rgb(59 42 26 / 0.06), 0 6px 16px rgb(59 42 26 / 0.05);
+}
+
+@layer base {
+  html {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+  body {
+    font-family: var(--font-sans);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  html[lang='ar'] body {
+    line-height: 1.8;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-gold-dark);
+    outline-offset: 2px;
+  }
+}
+
+@keyframes page-enter {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes draw-line {
+  to { stroke-dashoffset: 0; }
+}
+
+.page-enter {
+  animation: page-enter 180ms ease-out;
+}
+.draw-line {
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+  animation: draw-line 1.4s ease-out 0.2s forwards;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

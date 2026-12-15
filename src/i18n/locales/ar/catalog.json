@@ -1,0 +1,25 @@
+{
+  "categories": {
+    "dates": "تمور",
+    "vegetables": "خضروات",
+    "fruits": "فواكه",
+    "dairy": "ألبان",
+    "honey": "عسل ودبس",
+    "herbs": "أعشاب",
+    "other": "أخرى"
+  },
+  "units": {
+    "kg": "كجم",
+    "box": "علبة",
+    "piece": "حبة",
+    "bunch": "حزمة",
+    "liter": "لتر",
+    "jar": "مرطبان"
+  },
+  "availability": {
+    "available": "متوفر",
+    "low": "كمية محدودة",
+    "out": "غير متوفر"
+  },
+  "yearRound": "طوال العام"
+}
