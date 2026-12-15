@@ -1,5 +1,6 @@
 # Wasl Al Dhafra (وصل الظفرة)
 
+**Live Demo:** [View Website](https://your-project.vercel.app)
 Local-first React + Vite + TypeScript + Tailwind app. Mock data and demo accounts for now; backend and Supabase come later.
 
 ## Run locally
