@@ -1,7 +1,9 @@
-import type { Farm, InventoryMovement, Product, QrToken } from '@/services/contracts/catalog';
+import type { Farm, FarmUpdate, InventoryMovement, Product, QrToken } from '@/services/contracts/catalog';
+import type { Order } from '@/services/contracts/orders';
 import { ServiceError } from '@/services/contracts/errors';
 import { DEMO_USERS } from './seed/users';
 import { FARMS, MOVEMENTS, PRODUCTS, QR_TOKENS } from './seed/catalog';
+import { FARM_UPDATES, ORDERS } from './seed/farmer';
 import { readStorage, writeStorage } from './storage';
 
 function collection<T>(key: string, seed: T[]) {
@@ -15,6 +17,8 @@ export const farmsDb = collection<Farm>('farms', FARMS);
 export const productsDb = collection<Product>('products', PRODUCTS);
 export const tokensDb = collection<QrToken>('qr-tokens', QR_TOKENS);
 export const movementsDb = collection<InventoryMovement>('movements', MOVEMENTS);
+export const ordersDb = collection<Order>('orders', ORDERS);
+export const updatesDb = collection<FarmUpdate>('farm-updates', FARM_UPDATES);
 
 /** Mock stand-in for what the backend does from the signed-in identity. */
 export function requireFarm(): Farm {

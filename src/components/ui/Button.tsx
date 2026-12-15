@@ -2,7 +2,7 @@ import type { ButtonHTMLAttributes } from 'react';
 import { Link, type LinkProps } from 'react-router-dom';
 import { cn } from '@/lib/cn';
 
-type Variant = 'primary' | 'secondary' | 'ghost';
+type Variant = 'primary' | 'secondary' | 'ghost' | 'danger';
 type Size = 'sm' | 'md' | 'lg';
 
 const base =
@@ -11,6 +11,7 @@ const variants: Record<Variant, string> = {
   primary: 'bg-gold-dark text-white hover:bg-gold-deeper',
   secondary: 'border border-line bg-surface text-ink hover:bg-gold-soft',
   ghost: 'text-ink hover:bg-gold-soft',
+  danger: 'bg-clay text-white hover:bg-clay/90',
 };
 const sizes: Record<Size, string> = {
   sm: 'h-9 px-3 text-sm',

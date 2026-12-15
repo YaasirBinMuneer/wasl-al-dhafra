@@ -21,5 +21,13 @@
     "low": "Low stock",
     "out": "Unavailable"
   },
-  "yearRound": "Year-round"
+  "yearRound": "Year-round",
+  "orderStatus": {
+    "pending": "Pending confirmation",
+    "confirmed": "Confirmed",
+    "ready": "Ready for collection",
+    "completed": "Completed",
+    "rejected": "Rejected",
+    "cancelled": "Cancelled"
+  }
 }

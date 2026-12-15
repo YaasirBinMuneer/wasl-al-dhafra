@@ -129,5 +129,154 @@
     "allProducts": "All products",
     "showMore": "Show more",
     "noMovements": "No stock changes yet."
+  },
+  "overview": {
+    "title": "Overview",
+    "kpis": {
+      "products": "Listed products",
+      "inStock": "Products in stock",
+      "pending": "Pending requests",
+      "confirmed": "Confirmed orders",
+      "completed": "Completed orders",
+      "sales": "Total sales"
+    },
+    "salesNote": "From completed orders",
+    "alerts": "Needs attention",
+    "noAlerts": "Nothing needs attention right now.",
+    "pendingAlert": "Order requests waiting for your reply: {{n}}",
+    "lowLeft": "{{qty}} left",
+    "recentOrders": "Recent orders",
+    "noOrders": "No orders yet.",
+    "viewAll": "View all",
+    "activity": "Recent customer activity",
+    "updates": "Recent updates",
+    "noUpdates": "No updates published yet.",
+    "salesTrend": "Sales, last 6 months",
+    "orderActivity": "Orders per month"
+  },
+  "farm": {
+    "title": "My farm",
+    "tabs": {
+      "profile": "Profile",
+      "updates": "Updates"
+    },
+    "form": {
+      "name": "Farm name",
+      "location": "Location",
+      "story": "Farm story",
+      "phone": "Contact phone",
+      "email": "Contact email",
+      "categories": "Produce categories",
+      "season": "Seasonal availability",
+      "seasonHint": "Months your farm is producing. Leave empty for year-round.",
+      "photos": "Farm photos",
+      "addPhoto": "Add photo",
+      "photosHint": "Up to 4 photos.",
+      "removePhoto": "Remove",
+      "save": "Save changes",
+      "saved": "Changes saved"
+    },
+    "publicNote": "Your public farm page is built from this information. The contact details above are only shown to customers you have orders with.",
+    "updatesForm": {
+      "title": "Title",
+      "body": "Message",
+      "publish": "Publish update"
+    },
+    "updatesList": "Published updates",
+    "noUpdates": "No updates yet. Share news about harvests or new products.",
+    "delete": "Delete",
+    "published": "Published {{date}}",
+    "errors": {
+      "nameRequired": "Enter the farm name in at least one language.",
+      "emailInvalid": "Enter a valid email address.",
+      "titleRequired": "Enter a title in at least one language."
+    }
+  },
+  "orders": {
+    "title": "Orders",
+    "tabs": {
+      "pending": "Pending",
+      "active": "In progress",
+      "completed": "Completed",
+      "closed": "Closed",
+      "all": "All"
+    },
+    "empty": "No orders in this group.",
+    "moreItems": "+{{n}} more",
+    "requestedOn": "Requested {{date}}",
+    "note": "Customer note",
+    "total": "Total",
+    "items": "Items",
+    "actions": {
+      "confirm": "Confirm",
+      "reject": "Reject",
+      "ready": "Mark ready",
+      "complete": "Mark completed",
+      "cancel": "Cancel order",
+      "details": "Details"
+    },
+    "dialog": {
+      "rejectTitle": "Reject order request",
+      "cancelTitle": "Cancel order",
+      "reason": "Reason (optional)",
+      "reasonHint": "The customer will be able to see this.",
+      "confirmReject": "Reject request",
+      "confirmCancel": "Cancel order",
+      "back": "Go back",
+      "cancelNote": "Reserved stock will be returned to your inventory."
+    },
+    "details": {
+      "title": "Order details",
+      "history": "Status history",
+      "contact": "Contact",
+      "call": "Call",
+      "noContact": "This customer hasn't shared contact details.",
+      "rejectionReason": "Reason given"
+    },
+    "errors": {
+      "insufficientStock": "Not enough stock to confirm this order. Adjust your inventory first.",
+      "failed": "We couldn't update this order. Try again."
+    },
+    "events": {
+      "pending": "Order request from {{name}}",
+      "confirmed": "You confirmed {{name}}'s order",
+      "ready": "{{name}}'s order is ready",
+      "completed": "{{name}}'s order was completed",
+      "rejected": "You declined {{name}}'s request",
+      "cancelled": "{{name}}'s order was cancelled"
+    }
+  },
+  "customers": {
+    "title": "Customers",
+    "intro": "People who have ordered from your farm.",
+    "orders": "Orders",
+    "spent": "Spent",
+    "last": "Last order",
+    "often": "Often orders",
+    "repeat": "Repeat customer",
+    "view": "View history",
+    "history": "Order history",
+    "empty": {
+      "title": "No customers yet",
+      "body": "Customers appear here after their first order request."
+    }
+  },
+  "analytics": {
+    "title": "Analytics",
+    "sales": "Sales over time",
+    "salesNote": "Completed orders, per month",
+    "volume": "Order volume",
+    "volumeNote": "Orders created per month",
+    "topProducts": "Most popular products",
+    "byCategory": "Sales by product type",
+    "byStatus": "Orders by status",
+    "repeat": "Repeat customers",
+    "repeatBody": "{{repeat}} of {{total}} customers have ordered more than once.",
+    "inventory": "Inventory movement",
+    "inventoryNote": "Stock added and removed, per week",
+    "added": "Stock added",
+    "removed": "Stock removed",
+    "noData": "Not enough data yet.",
+    "sold": "{{qty}} sold"
   }
 }

@@ -1,9 +1,9 @@
 import type {
-  FarmService, InventoryMovement, InventoryService, MovementReason, Product, ProductService, QrService, QrToken,
+  FarmService, FarmUpdate, InventoryMovement, InventoryService, MovementReason, Product, ProductService, QrService, QrToken,
 } from '@/services/contracts/catalog';
 import { ServiceError } from '@/services/contracts/errors';
 import { generateId, generateToken } from '@/lib/token';
-import { movementsDb, productsDb, requireFarm, requireOwnProduct, tokensDb } from './db';
+import { farmsDb, movementsDb, productsDb, requireFarm, requireOwnProduct, tokensDb, updatesDb } from './db';
 import { delay } from './storage';
 
 const nowIso = () => new Date().toISOString();
@@ -23,6 +23,38 @@ export const mockFarmService: FarmService = {
   async getMine() {
     await delay();
     return requireFarm();
+  },
+
+  async updateMine(input) {
+    await delay();
+    const farm = requireFarm();
+    const updated = { ...farm, ...input };
+    farmsDb.save(farmsDb.all().map((f) => (f.id === farm.id ? updated : f)));
+    return updated;
+  },
+
+  async listUpdates() {
+    await delay();
+    const farm = requireFarm();
+    return updatesDb.all().filter((u) => u.farmId === farm.id).sort(newestFirst);
+  },
+
+  async createUpdate(input) {
+    await delay();
+    const farm = requireFarm();
+    const update: FarmUpdate = { id: generateId('fu'), farmId: farm.id, ...input, createdAt: nowIso() };
+    updatesDb.save([...updatesDb.all(), update]);
+    return update;
+  },
+
+  async deleteUpdate(id) {
+    await delay();
+    const farm = requireFarm();
+    const all = updatesDb.all();
+    const found = all.find((u) => u.id === id);
+    if (!found) throw new ServiceError('not_found');
+    if (found.farmId !== farm.id) throw new ServiceError('unauthorized');
+    updatesDb.save(all.filter((u) => u.id !== id));
   },
 };
 

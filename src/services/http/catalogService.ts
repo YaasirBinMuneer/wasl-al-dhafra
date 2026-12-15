@@ -9,6 +9,10 @@ const todo = (name: string): never => {
 
 export const httpFarmService: FarmService = {
   getMine: async () => todo('farm.getMine'),
+  updateMine: async () => todo('farm.updateMine'),
+  listUpdates: async () => todo('farm.listUpdates'),
+  createUpdate: async () => todo('farm.createUpdate'),
+  deleteUpdate: async () => todo('farm.deleteUpdate'),
 };
 
 export const httpProductService: ProductService = {

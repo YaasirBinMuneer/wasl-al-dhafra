@@ -81,8 +81,32 @@ export interface InventoryMovement {
 }
 
 // The backend derives "mine" from the signed-in user and enforces ownership.
+export interface FarmInput {
+  name: LocalizedText;
+  story: LocalizedText;
+  location: LocalizedText;
+  phone?: string;
+  email?: string;
+  categories: ProductCategory[];
+  seasonMonths: number[];
+  photos: string[];
+}
+
+export interface FarmUpdate {
+  id: string;
+  farmId: string;
+  title: LocalizedText;
+  body: LocalizedText;
+  createdAt: string;
+}
+export type FarmUpdateInput = Pick<FarmUpdate, 'title' | 'body'>;
+
 export interface FarmService {
   getMine(): Promise<Farm>;
+  updateMine(input: FarmInput): Promise<Farm>;
+  listUpdates(): Promise<FarmUpdate[]>; // newest first
+  createUpdate(input: FarmUpdateInput): Promise<FarmUpdate>;
+  deleteUpdate(id: string): Promise<void>;
 }
 
 export interface ProductService {

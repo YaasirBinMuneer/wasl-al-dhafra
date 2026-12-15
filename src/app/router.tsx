@@ -3,7 +3,12 @@ import { createBrowserRouter, type RouteObject } from 'react-router-dom';
 import { PlaceholderPage } from '@/components/shared/PlaceholderPage';
 import { SignInPage } from '@/features/auth/SignInPage';
 import { HomePage } from '@/features/public/HomePage';
+import { AnalyticsPage } from '@/features/analytics/AnalyticsPage';
+import { CustomersPage } from '@/features/customers/CustomersPage';
+import { MyFarmPage } from '@/features/farm/MyFarmPage';
 import { InventoryPage } from '@/features/inventory/InventoryPage';
+import { OrdersPage } from '@/features/orders/OrdersPage';
+import { OverviewPage } from '@/features/overview/OverviewPage';
 import { ProducePage } from '@/features/produce/ProducePage';
 import type { Role } from '@/services/contracts/types';
 import { AppRoot } from './AppRoot';
@@ -18,6 +23,11 @@ const stageFor: Record<Role, number> = { farmer: 2, customer: 3, admin: 4 };
 
 // Screens that are built; everything else stays a labelled placeholder.
 const realPages: Record<string, ReactElement> = {
+  '/farmer': <OverviewPage />,
+  '/farmer/farm': <MyFarmPage />,
+  '/farmer/orders': <OrdersPage />,
+  '/farmer/customers': <CustomersPage />,
+  '/farmer/analytics': <AnalyticsPage />,
   '/farmer/produce': <ProducePage />,
   '/farmer/inventory': <InventoryPage />,
 };

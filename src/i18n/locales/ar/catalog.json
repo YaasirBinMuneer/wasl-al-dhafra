@@ -21,5 +21,13 @@
     "low": "كمية محدودة",
     "out": "غير متوفر"
   },
-  "yearRound": "طوال العام"
+  "yearRound": "طوال العام",
+  "orderStatus": {
+    "pending": "بانتظار التأكيد",
+    "confirmed": "مؤكد",
+    "ready": "جاهز للاستلام",
+    "completed": "مكتمل",
+    "rejected": "مرفوض",
+    "cancelled": "ملغى"
+  }
 }
