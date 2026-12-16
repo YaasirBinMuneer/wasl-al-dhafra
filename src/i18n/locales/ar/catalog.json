@@ -26,8 +26,9 @@
     "pending": "بانتظار التأكيد",
     "confirmed": "مؤكد",
     "ready": "جاهز للاستلام",
-    "completed": "مكتمل",
+    "completed": "تم التسليم",
     "rejected": "مرفوض",
-    "cancelled": "ملغى"
+    "cancelled": "ملغى",
+    "dispatched": "تم الإرسال"
   }
 }

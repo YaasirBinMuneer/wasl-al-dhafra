@@ -1,4 +1,6 @@
-export const publicProductUrl = (token: string) => `${window.location.origin}/p/${token}`;
+import { env } from '@/config/env';
+
+export const publicProductUrl = (token: string) => `${env.publicBaseUrl || window.location.origin}/p/${token}`;
 
 export function downloadDataUrl(dataUrl: string, filename: string) {
   const a = document.createElement('a');

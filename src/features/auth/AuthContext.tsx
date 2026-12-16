@@ -9,6 +9,8 @@ interface AuthState {
   status: 'loading' | 'ready';
   signIn: (credentials: SignInCredentials) => Promise<User>;
   signOut: () => Promise<void>;
+  /** Re-reads the signed-in user, e.g. after the customer edits their name. */
+  refreshUser: () => Promise<void>;
 }
 
 const AuthContext = createContext<AuthState | null>(null);
@@ -49,7 +51,11 @@ export function AuthProvider({ children }: { children: ReactNode }) {
     setUser(null);
   }, [queryClient]);
 
-  const value = useMemo(() => ({ user, status, signIn, signOut }), [user, status, signIn, signOut]);
+  const refreshUser = useCallback(async () => {
+    setUser(await authService.getCurrentUser());
+  }, []);
+
+  const value = useMemo(() => ({ user, status, signIn, signOut, refreshUser }), [user, status, signIn, signOut, refreshUser]);
   return <AuthContext.Provider value={value}>{children}</AuthContext.Provider>;
 }
 

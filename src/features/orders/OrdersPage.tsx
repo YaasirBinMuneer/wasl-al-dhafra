@@ -17,14 +17,14 @@ import { OrderDetailsDialog, ReasonDialog } from './OrderDialogs';
 type Group = 'pending' | 'active' | 'completed' | 'closed' | 'all';
 const GROUPS: Record<Group, OrderStatus[] | null> = {
   pending: ['pending'],
-  active: ['confirmed', 'ready'],
+  active: ['confirmed', 'ready', 'dispatched'],
   completed: ['completed'],
   closed: ['rejected', 'cancelled'],
   all: null,
 };
 
 interface Action {
-  key: 'confirm' | 'reject' | 'ready' | 'complete' | 'cancel';
+  key: 'confirm' | 'reject' | 'ready' | 'dispatch' | 'complete' | 'cancel';
   to: OrderStatus;
   primary?: boolean;
   reason?: 'reject' | 'cancel';
@@ -36,12 +36,15 @@ const ACTIONS: Record<OrderStatus, Action[]> = {
   ],
   confirmed: [
     { key: 'ready', to: 'ready', primary: true },
+    { key: 'dispatch', to: 'dispatched' },
     { key: 'cancel', to: 'cancelled', reason: 'cancel' },
   ],
   ready: [
     { key: 'complete', to: 'completed', primary: true },
+    { key: 'dispatch', to: 'dispatched' },
     { key: 'cancel', to: 'cancelled', reason: 'cancel' },
   ],
+  dispatched: [{ key: 'complete', to: 'completed', primary: true }],
   completed: [],
   rejected: [],
   cancelled: [],

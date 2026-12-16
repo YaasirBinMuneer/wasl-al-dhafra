@@ -1,0 +1,190 @@
+{
+  "follow": {
+    "follow": "Follow farm",
+    "following": "Following"
+  },
+  "order": {
+    "title": "Request an order",
+    "from": "From",
+    "items": "Choose what you'd like",
+    "wholeOnly": "This item is ordered in whole numbers.",
+    "halvesOnly": "Use whole or half amounts, such as 1 or 1.5.",
+    "note": "Note for the farm (optional)",
+    "notePlaceholder": "Packaging, collection time, anything the farm should know",
+    "noPayment": "No payment is taken in the app. The farm confirms or rejects your request and arranges collection with you.",
+    "estimatedTotal": "Estimated total",
+    "submit": "Send request",
+    "noProducts": "This farm has nothing available to request right now.",
+    "sentTitle": "Request sent",
+    "sentBody": "Your request was sent to {{farm}}. You'll see its status in My orders.",
+    "sentNote": "The farm will confirm or reject it. Nothing has been charged.",
+    "viewOrders": "View my orders",
+    "shareLabel": "Share my phone number with this farm",
+    "shareHint": "Optional. Without this the farm can't see your number.",
+    "phone": "Phone number",
+    "errors": {
+      "empty_order": "Choose at least one item.",
+      "invalid_quantity": "Check the quantities. Some amounts aren't allowed for that item.",
+      "single_farm": "An order can only include products from one farm.",
+      "product_unavailable": "An item is no longer available. Refresh and try again.",
+      "insufficient_stock": "The farm doesn't have that much in stock any more. Lower the amount and try again.",
+      "invalid_phone": "Enter a valid phone number, or untick sharing.",
+      "failed": "We couldn't send your request. Please try again."
+    }
+  },
+  "reorder": {
+    "title": "Order again",
+    "intro": "Send {{farm}} a new request for the same items.",
+    "prices": "Items are requested at today's prices. Anything that's unavailable is left out and we'll tell you.",
+    "submit": "Send request",
+    "done": "Your new request was sent to {{farm}}.",
+    "nothing": "None of these items are available right now, so no request was sent.",
+    "skippedTitle": "Left out of the request",
+    "reason": {
+      "unavailable": "no longer available",
+      "insufficient_stock": "not enough in stock"
+    }
+  },
+  "orders": {
+    "title": "My orders",
+    "intro": "Orders are requests. Each farm confirms or rejects them, and you arrange collection with the farm.",
+    "tabs": {
+      "active": "Active",
+      "completed": "Completed",
+      "closed": "Closed",
+      "all": "All"
+    },
+    "emptyTitle": "No orders here yet",
+    "emptyBody": "When you request produce from a farm, it appears here with its status.",
+    "browse": "Browse products",
+    "farmUnavailable": "Farm no longer listed",
+    "requestedOn": "Requested {{date}}",
+    "hint": {
+      "pending": "Waiting for the farm to confirm.",
+      "confirmed": "The farm confirmed your request.",
+      "ready": "Your order is ready for collection.",
+      "completed": "Collected and completed. Thank you.",
+      "rejected": "The farm couldn't accept this request.",
+      "cancelled": "This request was cancelled.",
+      "dispatched": "Your farm has dispatched your order."
+    },
+    "rejectionReason": "Reason from the farm",
+    "note": "Your note",
+    "total": "Total",
+    "phoneShared": "Phone shared with the farm",
+    "progress": "Order progress",
+    "cancel": "Cancel request",
+    "reorder": "Order again",
+    "cancelTitle": "Cancel this request?",
+    "cancelBody": "Your request to {{farm}} will be cancelled. You can send a new one any time.",
+    "cancelFailed": "We couldn't cancel it. The farm may have just confirmed it. Refresh and check.",
+    "keep": "Keep request",
+    "cancelConfirm": "Cancel request"
+  },
+  "following": {
+    "title": "Followed farms",
+    "intro": "You'll hear about new harvests and news from these farms.",
+    "emptyTitle": "You aren't following any farms yet",
+    "emptyBody": "Follow a farm to see its news here and collect a stamp in your passport.",
+    "discover": "Discover farms",
+    "since": "Following since {{date}}",
+    "latest": "Latest news",
+    "noUpdates": "No news from this farm yet.",
+    "notify": "Bell alerts for this farm",
+    "notifyHint": "When on, new updates from this farm appear in your notifications. Updates are always listed on your home page.",
+    "updatesTitle": "Latest from your farms",
+    "noUpdatesAtAll": "No news from the farms you follow yet."
+  },
+  "settings": {
+    "title": "Settings",
+    "profile": "Your profile",
+    "name": "Name",
+    "nameHint": "Enter it in at least one language. Farms see your name on orders.",
+    "email": "Email",
+    "emailHint": "Your sign-in email can't be changed here.",
+    "phone": "Phone number (optional)",
+    "phoneHint": "Never shared on its own. It goes to a farm only when you tick the box on an order.",
+    "language": "Preferred language",
+    "languageHint": "Saving switches the app to this language.",
+    "notifications": "Notifications",
+    "notificationsHint": "Choose what appears in your notification list.",
+    "notifyFarmUpdates": "News from farms I follow",
+    "notifyFarmUpdatesHint": "New harvests and updates. You can also turn this off per farm on the followed farms page.",
+    "notifyOrders": "Order status changes",
+    "notifyOrdersHint": "When a farm confirms, rejects or completes your request.",
+    "saved": "Settings saved.",
+    "errors": {
+      "name_required": "Enter your name in English or Arabic.",
+      "invalid_phone": "Enter a valid phone number, or leave it empty.",
+      "failed": "We couldn't save your settings. Please try again."
+    }
+  },
+  "home": {
+    "welcome": "Welcome, {{name}}",
+    "subtitle": "Here's what's new from the farms and events around Al Dhafra.",
+    "passport": {
+      "title": "Your passport",
+      "stamps": "Stamps collected: {{n}}",
+      "open": "Open passport"
+    },
+    "orders": {
+      "title": "Your orders",
+      "none": "No open requests.",
+      "summary": "Open: {{open}}. Waiting for the farm: {{waiting}}.",
+      "view": "View orders"
+    },
+    "announcements": "Announcements",
+    "updates": "News from your farms",
+    "seeAll": "See all",
+    "noFollows": "Follow a farm to see its news here.",
+    "noUpdates": "No news from your farms yet.",
+    "events": "Coming up",
+    "noEvents": "No upcoming events right now.",
+    "recommended": "Recommended for you",
+    "noRecommended": "Nothing to recommend right now.",
+    "recent": "Recently viewed",
+    "featuredFarms": "Farms to discover"
+  },
+  "notifications": {
+    "unreadMark": "Unread:",
+    "order": {
+      "pending": "request sent",
+      "confirmed": "confirmed your request",
+      "ready": "your order is ready for collection",
+      "completed": "marked your order as delivered",
+      "rejected": "couldn't accept your request",
+      "cancelled": "cancelled your order",
+      "dispatched": "your order is on its way"
+    },
+    "openUnread": "Notifications, {{n}} unread",
+    "open": "Notifications",
+    "title": "Notifications",
+    "loading": "Loading…",
+    "failed": "We couldn't load your notifications.",
+    "emptyTitle": "You're all caught up",
+    "emptyBody": "News from farms you follow and changes to your orders appear here.",
+    "markAll": "Mark all as read",
+    "preferences": "Notification preferences"
+  },
+  "cart": {
+    "title": "Your cart",
+    "open": "Open cart",
+    "openCount": "Open cart, {{n}} products",
+    "add": "Add to cart",
+    "added": "Added to your cart.",
+    "startedNew": "Started a new cart with this product.",
+    "inCart": "In your cart: {{qty}}",
+    "viewCart": "View cart",
+    "empty": "Your cart is empty.",
+    "emptyBody": "Add products from a farm, then send one request for everything in your cart.",
+    "browse": "Browse products",
+    "remove": "Remove {{name}}",
+    "decrease": "Decrease {{name}}",
+    "increase": "Increase {{name}}",
+    "quantity": "Quantity of {{name}}",
+    "fromFarm": "From {{farm}}",
+    "otherFarm": "Your cart has products from {{farm}}. One request can only include one farm.",
+    "startNew": "Start a new cart with this product",
+    "keepCart": "Keep my current cart"
+  }
+}

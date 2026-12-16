@@ -18,6 +18,8 @@
   --color-amber-soft: #f8ecd0;
   --color-clay: #9f3b2e;
   --color-clay-soft: #f6e2de;
+  --color-sky: #2f6a94;
+  --color-sky-soft: #e0ebf4;
 
   --radius-card: 1rem;
   --shadow-card: 0 1px 2px rgb(59 42 26 / 0.06), 0 6px 16px rgb(59 42 26 / 0.05);
@@ -66,4 +68,64 @@
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
   }
+}
+
+/* ---------- Passport book (Stage 3C) ---------- */
+/* The spine is on the start edge: left in English, right in Arabic. --book-dir mirrors the turn. */
+.book-stage {
+  --book-dir: 1;
+  perspective: 1800px;
+}
+html[dir='rtl'] .book-stage {
+  --book-dir: -1;
+}
+.book-leaf {
+  transform-origin: left center;
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+  will-change: transform;
+}
+html[dir='rtl'] .book-leaf {
+  transform-origin: right center;
+}
+/* Paper shading toward the spine, mirrored for RTL. */
+.leaf-spine {
+  background-image: linear-gradient(to right, rgb(59 42 26 / 0.1), transparent 9%);
+}
+html[dir='rtl'] .leaf-spine {
+  background-image: linear-gradient(to left, rgb(59 42 26 / 0.1), transparent 9%);
+}
+
+@keyframes leaf-away {
+  from { transform: rotateY(0deg); box-shadow: 0 0 0 rgb(59 42 26 / 0); }
+  35% { box-shadow: 12px 4px 30px rgb(59 42 26 / 0.35); }
+  to { transform: rotateY(calc(var(--book-dir) * -180deg)); box-shadow: 0 0 0 rgb(59 42 26 / 0); }
+}
+@keyframes leaf-back {
+  from { transform: rotateY(calc(var(--book-dir) * -180deg)); }
+  to { transform: rotateY(0deg); }
+}
+.leaf-away { animation: leaf-away 650ms cubic-bezier(0.45, 0.05, 0.25, 1) forwards; }
+.leaf-back { animation: leaf-back 650ms cubic-bezier(0.45, 0.05, 0.25, 1) forwards; }
+
+@keyframes stamp-reveal {
+  0% { opacity: 0; transform: scale(1.7) rotate(-14deg); }
+  55% { opacity: 1; transform: scale(0.94) rotate(2deg); }
+  100% { opacity: 1; transform: scale(1) rotate(0deg); }
+}
+@keyframes stamp-ring {
+  from { opacity: 0.55; transform: scale(0.6); }
+  to { opacity: 0; transform: scale(1.5); }
+}
+.stamp-reveal { animation: stamp-reveal 700ms cubic-bezier(0.2, 0.9, 0.3, 1.2) both; }
+.stamp-ring { animation: stamp-ring 900ms ease-out both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .leaf-away, .leaf-back, .stamp-reveal, .stamp-ring { animation: none !important; }
+  .leaf-away { display: none; }
+}
+
+/* Page turns: the 3D flip only shows when the element holding the leaves has a perspective. */
+.book-pages {
+  perspective: 1800px;
 }

@@ -26,8 +26,9 @@
     "pending": "Pending confirmation",
     "confirmed": "Confirmed",
     "ready": "Ready for collection",
-    "completed": "Completed",
+    "completed": "Delivered",
     "rejected": "Rejected",
-    "cancelled": "Cancelled"
+    "cancelled": "Cancelled",
+    "dispatched": "Dispatched"
   }
 }

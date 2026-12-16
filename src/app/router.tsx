@@ -2,7 +2,23 @@ import type { ReactElement } from 'react';
 import { createBrowserRouter, type RouteObject } from 'react-router-dom';
 import { PlaceholderPage } from '@/components/shared/PlaceholderPage';
 import { SignInPage } from '@/features/auth/SignInPage';
+import { CustomerEventsPage } from '@/features/customer/CustomerEventsPage';
+import { CustomerHomePage } from '@/features/customer/CustomerHomePage';
+import { CustomerOrdersPage } from '@/features/customer/CustomerOrdersPage';
+import { CustomerProductsPage } from '@/features/customer/CustomerProductsPage';
+import { CustomerSettingsPage } from '@/features/customer/SettingsPage';
+import { DiscoverPage } from '@/features/customer/DiscoverPage';
+import { FollowingPage } from '@/features/customer/FollowingPage';
+import { PassportPage } from '@/features/passport/PassportPage';
+import { EventDetailPage } from '@/features/events/EventDetailPage';
+import { EventsPage } from '@/features/events/EventsPage';
+import { AboutPage } from '@/features/public/AboutPage';
+import { FarmProfilePage } from '@/features/public/FarmProfilePage';
+import { FarmsPage } from '@/features/public/FarmsPage';
 import { HomePage } from '@/features/public/HomePage';
+import { ProductDetailPage } from '@/features/public/ProductDetailPage';
+import { ProductsPage } from '@/features/public/ProductsPage';
+import { QrLandingPage } from '@/features/public/QrLandingPage';
 import { AnalyticsPage } from '@/features/analytics/AnalyticsPage';
 import { CustomersPage } from '@/features/customers/CustomersPage';
 import { MyFarmPage } from '@/features/farm/MyFarmPage';
@@ -30,6 +46,14 @@ const realPages: Record<string, ReactElement> = {
   '/farmer/analytics': <AnalyticsPage />,
   '/farmer/produce': <ProducePage />,
   '/farmer/inventory': <InventoryPage />,
+  '/customer': <CustomerHomePage />,
+  '/customer/discover': <DiscoverPage />,
+  '/customer/following': <FollowingPage />,
+  '/customer/orders': <CustomerOrdersPage />,
+  '/customer/events': <CustomerEventsPage />,
+  '/customer/passport': <PassportPage />,
+  '/customer/settings': <CustomerSettingsPage />,
+  '/customer/products': <CustomerProductsPage />,
 };
 
 function dashboardChildren(role: Role): RouteObject[] {
@@ -38,14 +62,6 @@ function dashboardChildren(role: Role): RouteObject[] {
     return item.end ? { index: true, element } : { path: item.to.slice(role.length + 2), element };
   });
 }
-
-const publicPlaceholders: Array<{ path: string; titleKey: string }> = [
-  { path: 'farms', titleKey: 'nav.public.farms' },
-  { path: 'products', titleKey: 'nav.public.products' },
-  { path: 'events', titleKey: 'nav.public.events' },
-  { path: 'about', titleKey: 'nav.public.about' },
-  { path: 'p/:token', titleKey: 'nav.public.products' }, // QR landing page (Stage 3)
-];
 
 export const router = createBrowserRouter([
   {
@@ -56,17 +72,30 @@ export const router = createBrowserRouter([
         children: [
           { index: true, element: <HomePage /> },
           { path: 'signin', element: <SignInPage /> },
-          ...publicPlaceholders.map((p) => ({
-            path: p.path,
-            element: <PlaceholderPage titleKey={p.titleKey} stage={3} />,
-          })),
+          { path: 'farms', element: <FarmsPage /> },
+          { path: 'farms/:slug', element: <FarmProfilePage /> },
+          { path: 'products', element: <ProductsPage /> },
+          { path: 'products/:id', element: <ProductDetailPage /> },
+          { path: 'about', element: <AboutPage /> },
+          { path: 'p/:token', element: <QrLandingPage /> },
+          { path: 'events', element: <EventsPage /> },
+          { path: 'events/:id', element: <EventDetailPage /> },
           { path: '*', element: <NotFoundPage /> },
         ],
       },
       ...(['farmer', 'customer', 'admin'] as const).map<RouteObject>((role) => ({
         path: role,
         element: <RequireRole role={role} />,
-        children: [{ element: <DashboardLayout role={role} />, children: dashboardChildren(role) }],
+        children: [
+          {
+            element: <DashboardLayout role={role} />,
+            // The passport is opened from the sidebar, so it is not in the navigation list.
+            children: [
+              ...dashboardChildren(role),
+              ...(role === 'customer' ? [{ path: 'passport', element: <PassportPage /> }] : []),
+            ],
+          },
+        ],
       })),
     ],
   },

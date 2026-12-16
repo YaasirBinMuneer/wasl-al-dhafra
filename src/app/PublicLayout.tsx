@@ -6,6 +6,7 @@ import { LinkButton } from '@/components/ui/Button';
 import { LanguageSwitcher } from '@/components/layout/LanguageSwitcher';
 import { Logo } from '@/components/layout/Logo';
 import { useAuth } from '@/features/auth/AuthContext';
+import { CartButton } from '@/features/cart/CartButton';
 import { cn } from '@/lib/cn';
 import { publicNav, roleHome } from './navigation';
 
@@ -15,6 +16,7 @@ const linkClass = ({ isActive }: { isActive: boolean }) =>
     isActive ? 'bg-gold-soft text-ink' : 'text-muted hover:text-ink',
   );
 
+/** Header and mobile menu stay fixed. Only the page content below them scrolls. */
 export function PublicLayout() {
   const { t } = useTranslation();
   const { user } = useAuth();
@@ -27,7 +29,7 @@ export function PublicLayout() {
 
   return (
     <>
-      <header className="sticky top-0 z-30 border-b border-line bg-paper/90 backdrop-blur">
+      <header className="relative z-30 shrink-0 border-b border-line bg-paper/95 backdrop-blur">
         <div className="mx-auto flex h-16 max-w-6xl items-center gap-6 px-4">
           <Link to="/" aria-label={t('brand.name')}>
             <Logo />
@@ -40,6 +42,7 @@ export function PublicLayout() {
             ))}
           </nav>
           <div className="ms-auto flex items-center gap-2">
+            {user?.role === 'customer' && <CartButton />}
             <LanguageSwitcher />
             {user ? (
               <LinkButton to={roleHome[user.role]} variant="secondary" className="hidden sm:inline-flex">
@@ -89,16 +92,17 @@ export function PublicLayout() {
         </div>
       </header>
 
-      <main id="main" key={pathname} className="page-enter flex-1">
-        <Outlet />
-      </main>
-
-      <footer className="border-t border-line">
-        <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 md:flex-row md:items-center md:justify-between">
-          <Logo />
-          <p className="text-sm text-muted">{t('footer.note')}</p>
-        </div>
-      </footer>
+      <div id="main" className="min-h-0 flex-1 overflow-y-auto">
+        <main key={pathname} className="page-enter">
+          <Outlet />
+        </main>
+        <footer className="border-t border-line">
+          <div className="mx-auto flex max-w-6xl flex-col gap-3 px-4 py-8 md:flex-row md:items-center md:justify-between">
+            <Logo />
+            <p className="text-sm text-muted">{t('footer.note')}</p>
+          </div>
+        </footer>
+      </div>
     </>
   );
 }

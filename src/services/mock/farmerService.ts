@@ -6,6 +6,7 @@ import type {
 import { getAvailability } from '@/lib/inventory';
 import { generateId } from '@/lib/token';
 import { movementsDb, ordersDb, productsDb, requireFarm } from './db';
+import { awardStamp } from './stamps';
 import { delay } from './storage';
 
 const DAY = 86_400_000;
@@ -15,8 +16,9 @@ const isLive = (o: Order) => o.status !== 'rejected' && o.status !== 'cancelled'
 
 const ALLOWED: Record<OrderStatus, OrderStatus[]> = {
   pending: ['confirmed', 'rejected'],
-  confirmed: ['ready', 'cancelled'],
-  ready: ['completed', 'cancelled'],
+  confirmed: ['ready', 'dispatched', 'cancelled'],
+  ready: ['dispatched', 'completed', 'cancelled'],
+  dispatched: ['completed'],
   completed: [],
   rejected: [],
   cancelled: [],
@@ -71,7 +73,7 @@ export const mockOrderService: OrderService = {
     if (!ALLOWED[order.status].includes(status)) throw new ServiceError('invalid_input', 'invalid_transition');
 
     if (status === 'confirmed') applyStock(order, -1);
-    if (status === 'cancelled' && (order.status === 'confirmed' || order.status === 'ready')) applyStock(order, 1);
+    if (status === 'cancelled' && ['confirmed', 'ready', 'dispatched'].includes(order.status)) applyStock(order, 1);
 
     const now = nowIso();
     const updated: Order = {
@@ -79,6 +81,8 @@ export const mockOrderService: OrderService = {
       rejectionReason: status === 'rejected' && reason?.trim() ? reason.trim() : order.rejectionReason,
     };
     ordersDb.save(all.map((o) => (o.id === id ? updated : o)));
+    // The only place a purchase stamp is earned: the farm marking the order completed.
+    if (status === 'completed') awardStamp(order.customerId, 'purchase_completed', order.id, { farmId: order.farmId });
     return updated;
   },
 };
@@ -146,7 +150,7 @@ export const mockAnalyticsService: AnalyticsService = {
         listedProducts: products.length,
         inStockProducts: products.filter((p) => getAvailability(p) !== 'out').length,
         pendingOrders: orders.filter((o) => o.status === 'pending').length,
-        confirmedOrders: orders.filter((o) => o.status === 'confirmed' || o.status === 'ready').length,
+        confirmedOrders: orders.filter((o) => ['confirmed', 'ready', 'dispatched'].includes(o.status)).length,
         completedOrders: orders.filter((o) => o.status === 'completed').length,
         totalSales: orders.filter((o) => o.status === 'completed').reduce((s, o) => s + o.total, 0),
       },
@@ -186,7 +190,7 @@ export const mockAnalyticsService: AnalyticsService = {
       }
     }
 
-    const byStatus: Record<OrderStatus, number> = { pending: 0, confirmed: 0, ready: 0, completed: 0, rejected: 0, cancelled: 0 };
+    const byStatus: Record<OrderStatus, number> = { pending: 0, confirmed: 0, ready: 0, dispatched: 0, completed: 0, rejected: 0, cancelled: 0 };
     for (const o of orders) byStatus[o.status] += 1;
 
     const perCustomer = new Map<string, number>();

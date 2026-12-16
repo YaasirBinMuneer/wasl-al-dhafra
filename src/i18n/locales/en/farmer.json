@@ -211,9 +211,10 @@
       "confirm": "Confirm",
       "reject": "Reject",
       "ready": "Mark ready",
-      "complete": "Mark completed",
+      "complete": "Mark delivered",
       "cancel": "Cancel order",
-      "details": "Details"
+      "details": "Details",
+      "dispatch": "Mark dispatched"
     },
     "dialog": {
       "rejectTitle": "Reject order request",
@@ -241,9 +242,10 @@
       "pending": "Order request from {{name}}",
       "confirmed": "You confirmed {{name}}'s order",
       "ready": "{{name}}'s order is ready",
-      "completed": "{{name}}'s order was completed",
+      "completed": "{{name}}'s order was delivered",
       "rejected": "You declined {{name}}'s request",
-      "cancelled": "{{name}}'s order was cancelled"
+      "cancelled": "{{name}}'s order was cancelled",
+      "dispatched": "You dispatched {{name}}'s order"
     }
   },
   "customers": {

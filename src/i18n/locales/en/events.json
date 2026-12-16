@@ -1,0 +1,127 @@
+{
+  "title": "Events and experiences",
+  "subtitle": "Gatherings and farm visits across Al Dhafra. Tell us you're interested or request a booking. Nothing is paid through Wasl.",
+  "announcements": "Announcements",
+  "kind": {
+    "all": "All",
+    "event": "Event",
+    "experience": "Experience",
+    "eventPlural": "Events",
+    "experiencePlural": "Experiences"
+  },
+  "category": {
+    "all": "All categories",
+    "festival": "Festival",
+    "market": "Market",
+    "workshop": "Workshop",
+    "tour": "Farm tour",
+    "tasting": "Tasting"
+  },
+  "categoryLabel": "Category",
+  "showPast": "Show past events",
+  "view": {
+    "all": "All",
+    "saved": "Saved",
+    "requests": "My requests"
+  },
+  "resultCount": "Results: {{n}}",
+  "empty": {
+    "all": {
+      "title": "Nothing scheduled",
+      "body": "Try another category, or show past events."
+    },
+    "saved": {
+      "title": "No saved events",
+      "body": "Save an event to find it here later."
+    },
+    "requests": {
+      "title": "No requests yet",
+      "body": "Events and experiences you register for appear here."
+    }
+  },
+  "ended": "Ended",
+  "fee": {
+    "free": "Free",
+    "paid": "{{price}} per person, paid to the host"
+  },
+  "spots": {
+    "full": "Fully booked",
+    "left": "Spots left: {{n}}"
+  },
+  "save": {
+    "save": "Save",
+    "saved": "Saved"
+  },
+  "registration": {
+    "status": {
+      "requested": {
+        "event": "Interest registered",
+        "experience": "Booking requested"
+      },
+      "confirmed": {
+        "event": "Confirmed",
+        "experience": "Booking confirmed"
+      },
+      "declined": {
+        "event": "Not available",
+        "experience": "Booking declined"
+      }
+    },
+    "cancel": "Cancel my request"
+  },
+  "register": {
+    "title": {
+      "event": "Register your interest",
+      "experience": "Request a booking"
+    },
+    "done": {
+      "event": "Thanks! We've noted your interest in {{title}}.",
+      "experience": "Your booking request for {{title}} was sent. The host will confirm it."
+    },
+    "noPayment": "Nothing is charged through Wasl. Any fee is paid to the host directly.",
+    "guests": "Number of people",
+    "guestsHint": "Up to {{max}}.",
+    "guestsInvalid": "Enter a whole number within the limit.",
+    "note": "Note (optional)",
+    "notePlaceholder": "Anything the host should know",
+    "errors": {
+      "event_ended": "This event has already taken place.",
+      "invalid_guests": "Enter a whole number of people, up to 6.",
+      "not_enough_spots": "There aren't that many spots left. Lower the number and try again.",
+      "already_requested": "You've already registered for this.",
+      "failed": "We couldn't complete that. Please try again."
+    },
+    "submit": {
+      "event": "Register interest",
+      "experience": "Send booking request"
+    },
+    "signIn": {
+      "event": "Sign in to register interest",
+      "experience": "Sign in to request a booking"
+    },
+    "cta": {
+      "event": "I'm interested",
+      "experience": "Request a booking"
+    }
+  },
+  "detail": {
+    "endedNote": "This has already taken place.",
+    "signInNote": "Signing in brings you straight back to this page.",
+    "customersOnly": "Registering is for customer accounts.",
+    "fullNote": "All spots are taken.",
+    "notFoundTitle": "Event not found",
+    "notFoundBody": "This event doesn't exist or has been removed.",
+    "back": "Back to events",
+    "when": "When",
+    "where": "Where",
+    "fee": "Cost",
+    "feeNote": "Paid to the host, not through Wasl.",
+    "availability": "Availability",
+    "host": "Hosted by",
+    "viewFarm": "View farm"
+  },
+  "filters": {
+    "type": "Type",
+    "show": "Show"
+  }
+}

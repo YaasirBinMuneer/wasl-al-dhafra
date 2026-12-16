@@ -1,7 +1,8 @@
 import type { Product, ProductCategory, ProductUnit } from './catalog';
 import type { LocalizedText } from './types';
 
-export type OrderStatus = 'pending' | 'confirmed' | 'ready' | 'completed' | 'rejected' | 'cancelled';
+export type OrderStatus = 'pending' | 'confirmed' | 'ready' | 'dispatched' | 'completed' | 'rejected' | 'cancelled';
+// completed is shown to people as "Delivered". It is the status that creates a purchase stamp.
 
 /** Snapshot of the product at order time, so later edits never rewrite history. */
 export interface OrderItem {
@@ -15,6 +16,8 @@ export interface OrderItem {
 export interface OrderStatusEvent {
   status: OrderStatus;
   at: string;
+  /** Set when the customer made the change (their own cancellation), so it is not notified back to them. */
+  by?: 'customer';
 }
 
 export interface Order {

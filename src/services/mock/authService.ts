@@ -1,7 +1,8 @@
 import type { AuthService, DevTools } from '@/services/contracts/auth';
 import { ServiceError } from '@/services/contracts/errors';
+import { sessionUser } from './db';
 import { DEMO_USERS } from './seed/users';
-import { delay, readStorage, removeStorage, writeStorage } from './storage';
+import { delay, removeStorage, writeStorage } from './storage';
 
 const SESSION_KEY = 'session';
 
@@ -12,15 +13,14 @@ const SESSION_KEY = 'session';
 export const mockAuthService: AuthService = {
   async getCurrentUser() {
     await delay();
-    const id = readStorage<string | null>(SESSION_KEY, null);
-    return DEMO_USERS.find((u) => u.id === id) ?? null;
+    return sessionUser() ?? null;
   },
   async signIn({ email }) {
     await delay();
     const user = DEMO_USERS.find((u) => u.email === email.trim().toLowerCase());
     if (!user) throw new ServiceError('invalid_credentials');
     writeStorage(SESSION_KEY, user.id);
-    return user;
+    return sessionUser() ?? user;
   },
   async signOut() {
     await delay(40);

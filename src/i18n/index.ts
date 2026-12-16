@@ -6,11 +6,17 @@ import enPublic from './locales/en/public.json';
 import enAuth from './locales/en/auth.json';
 import enCatalog from './locales/en/catalog.json';
 import enFarmer from './locales/en/farmer.json';
+import enCustomer from './locales/en/customer.json';
+import enEvents from './locales/en/events.json';
+import enPassport from './locales/en/passport.json';
 import arCommon from './locales/ar/common.json';
 import arPublic from './locales/ar/public.json';
 import arAuth from './locales/ar/auth.json';
 import arCatalog from './locales/ar/catalog.json';
 import arFarmer from './locales/ar/farmer.json';
+import arCustomer from './locales/ar/customer.json';
+import arEvents from './locales/ar/events.json';
+import arPassport from './locales/ar/passport.json';
 
 export const LANGUAGE_DIR = { en: 'ltr', ar: 'rtl' } as const;
 
@@ -26,10 +32,10 @@ export const i18nReady = i18n
   .use(initReactI18next)
   .init({
     resources: {
-      en: { common: enCommon, public: enPublic, auth: enAuth, catalog: enCatalog, farmer: enFarmer },
-      ar: { common: arCommon, public: arPublic, auth: arAuth, catalog: arCatalog, farmer: arFarmer },
+      en: { common: enCommon, public: enPublic, auth: enAuth, catalog: enCatalog, farmer: enFarmer, customer: enCustomer, events: enEvents, passport: enPassport },
+      ar: { common: arCommon, public: arPublic, auth: arAuth, catalog: arCatalog, farmer: arFarmer, customer: arCustomer, events: arEvents, passport: arPassport },
     },
-    ns: ['common', 'public', 'auth', 'catalog', 'farmer'],
+    ns: ['common', 'public', 'auth', 'catalog', 'farmer', 'customer', 'events', 'passport'],
     defaultNS: 'common',
     fallbackLng: 'en',
     supportedLngs: ['en', 'ar'],

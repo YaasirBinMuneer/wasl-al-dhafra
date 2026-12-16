@@ -1,5 +1,5 @@
 import {
-  BookMarked, Boxes, CalendarDays, ClipboardList, Compass, Heart, LayoutDashboard, Leaf,
+  Boxes, CalendarDays, ClipboardList, Compass, Heart, LayoutDashboard, Leaf,
   Package, Settings, ShoppingBasket, Store, TrendingUp, UserCheck, Users, Wheat,
   type LucideIcon,
 } from 'lucide-react';
@@ -44,7 +44,6 @@ export const roleNav: Record<Role, NavItem[]> = {
     { to: '/customer/following', labelKey: 'nav.customer.following', icon: Heart },
     { to: '/customer/orders', labelKey: 'nav.customer.orders', icon: ShoppingBasket },
     { to: '/customer/events', labelKey: 'nav.customer.events', icon: CalendarDays },
-    { to: '/customer/passport', labelKey: 'nav.customer.passport', icon: BookMarked },
     { to: '/customer/settings', labelKey: 'nav.customer.settings', icon: Settings },
   ],
   admin: [

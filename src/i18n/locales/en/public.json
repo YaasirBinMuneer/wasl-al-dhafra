@@ -20,5 +20,132 @@
         "body": "Scans, orders and visits become stamps in your Wasl passport."
       }
     }
+  },
+  "error": {
+    "title": "Something went wrong",
+    "body": "We couldn't load this page. Please try again.",
+    "retry": "Try again"
+  },
+  "cta": {
+    "follow": "Follow farm",
+    "requestOrder": "Request order",
+    "signInToOrder": "Sign in to request an order",
+    "signInToFollow": "Sign in to follow",
+    "signInNote": "Signing in brings you straight back to this page.",
+    "customersOnly": "Following farms and requesting orders is for customer accounts.",
+    "soldOut": "This product is unavailable right now, so it can't be requested.",
+    "orderNote": "The farm confirms or rejects your request. No payment is taken in the app."
+  },
+  "farms": {
+    "title": "Discover farms",
+    "subtitle": "Meet the growers of Al Dhafra and see what they harvest.",
+    "searchLabel": "Search farms",
+    "searchPlaceholder": "Farm name or place",
+    "allCategories": "All",
+    "emptyTitle": "No farms match",
+    "emptyBody": "Try a different search or category.",
+    "productsCount": "Products: {{n}}"
+  },
+  "farm": {
+    "backToFarms": "Back to farms",
+    "season": "Harvest season",
+    "products": "Products",
+    "noProducts": "This farm has no products listed right now.",
+    "updates": "Latest from the farm",
+    "noUpdates": "No updates yet.",
+    "notFoundTitle": "Farm not found",
+    "notFoundBody": "This farm doesn't exist or isn't open to visitors."
+  },
+  "products": {
+    "title": "Products",
+    "subtitle": "Fresh from Al Dhafra's farms. Request what you'd like and the farm confirms.",
+    "searchLabel": "Search products",
+    "searchPlaceholder": "Dates, mint, camel milk…",
+    "category": "Category",
+    "allCategories": "All categories",
+    "farm": "Farm",
+    "allFarms": "All farms",
+    "sortLabel": "Sort by",
+    "sort": {
+      "newest": "Newest",
+      "priceAsc": "Price: low to high",
+      "priceDesc": "Price: high to low",
+      "name": "Name"
+    },
+    "inStockOnly": "In stock only",
+    "resultCount": "Results: {{n}}",
+    "emptyTitle": "No products match",
+    "emptyBody": "Try removing a filter or searching for something else.",
+    "perUnit": "{{price}} / {{unit}}"
+  },
+  "product": {
+    "price": "Price",
+    "category": "Category",
+    "variety": "Variety",
+    "season": "Season",
+    "from": "Grown by",
+    "viewFarm": "View farm",
+    "backToProducts": "Back to products",
+    "notFoundTitle": "Product not found",
+    "notFoundBody": "This product isn't available any more."
+  },
+  "qr": {
+    "scanned": "You scanned a Wasl code",
+    "fromFarm": "Grown by",
+    "linkLabel": "Link to this product",
+    "copy": "Copy",
+    "copied": "Copied",
+    "share": "Share",
+    "fullPage": "Open the full product page",
+    "browseProducts": "Browse products",
+    "discoverFarms": "Discover farms",
+    "revoked": {
+      "title": "This QR code is no longer active",
+      "body": "The farm may have replaced it with a newer code. Browse the farms to find the product."
+    },
+    "archived": {
+      "title": "This product is no longer listed",
+      "body": "The farm has stopped offering it. See what else is growing."
+    },
+    "unknown": {
+      "title": "We don't recognise this code",
+      "body": "Check that the whole code was scanned, or browse products instead."
+    },
+    "stampEarned": "You earned a passport stamp for this product.",
+    "viewPassport": "View passport"
+  },
+  "about": {
+    "title": "About Wasl Al Dhafra",
+    "intro": "Wasl connects the growers of Al Dhafra with the people who enjoy their produce, from the grower's hands to your home.",
+    "howTitle": "How it works",
+    "steps": {
+      "follow": {
+        "title": "Follow your farms",
+        "body": "Keep up with harvests and news from the growers you like."
+      },
+      "scan": {
+        "title": "Scan the box",
+        "body": "Every product carries a QR code that leads to the farm behind it."
+      },
+      "request": {
+        "title": "Request an order",
+        "body": "Send a request. The farm confirms it and arranges collection."
+      },
+      "stamp": {
+        "title": "Collect stamps",
+        "body": "Scans, follows and orders become stamps in your Wasl passport."
+      }
+    },
+    "promiseTitle": "Our promises",
+    "promises": {
+      "approved": {
+        "title": "Approved farms only",
+        "body": "Every farm on Wasl is reviewed and approved by our team before it appears."
+      },
+      "noPayment": {
+        "title": "No payment in the app",
+        "body": "Orders are requests that the farm confirms or rejects. Nothing is charged through Wasl."
+      }
+    }
   }
 }

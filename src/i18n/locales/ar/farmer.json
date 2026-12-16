@@ -211,9 +211,10 @@
       "confirm": "تأكيد",
       "reject": "رفض",
       "ready": "جاهز للاستلام",
-      "complete": "تم الاستلام",
+      "complete": "تم التسليم",
       "cancel": "إلغاء الطلب",
-      "details": "التفاصيل"
+      "details": "التفاصيل",
+      "dispatch": "تم الإرسال"
     },
     "dialog": {
       "rejectTitle": "رفض طلب الشراء",
@@ -241,9 +242,10 @@
       "pending": "طلب شراء من {{name}}",
       "confirmed": "أكدت طلب {{name}}",
       "ready": "طلب {{name}} جاهز",
-      "completed": "اكتمل طلب {{name}}",
+      "completed": "تم تسليم طلب {{name}}",
       "rejected": "رفضت طلب {{name}}",
-      "cancelled": "أُلغي طلب {{name}}"
+      "cancelled": "أُلغي طلب {{name}}",
+      "dispatched": "أرسلت طلب {{name}}"
     }
   },
   "customers": {

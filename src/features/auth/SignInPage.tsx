@@ -9,6 +9,9 @@ import { roleHome } from '@/app/navigation';
 import type { Role } from '@/services/contracts/types';
 import { useAuth } from './AuthContext';
 
+// Public pages a visitor can be sent back to after signing in (e.g. a QR product page).
+const PUBLIC_RETURN = /^\/(p\/|farms|products|events|about)/;
+
 const roleTone: Record<Role, BadgeTone> = { admin: 'gold', farmer: 'success', customer: 'neutral' };
 
 export function SignInPage() {
@@ -26,7 +29,8 @@ export function SignInPage() {
     setFailed(false);
     try {
       const user = await signIn({ email });
-      navigate(from && from.startsWith(`/${user.role}`) ? from : roleHome[user.role], { replace: true });
+      const canReturn = from && (from.startsWith(`/${user.role}`) || PUBLIC_RETURN.test(from));
+      navigate(canReturn ? from : roleHome[user.role], { replace: true });
     } catch {
       setFailed(true);
       setBusy(null);
@@ -36,6 +40,7 @@ export function SignInPage() {
   return (
     <div className="mx-auto max-w-lg px-4 py-10 md:py-16">
       <h1 className="text-2xl font-semibold md:text-3xl">{t('signIn.title')}</h1>
+      {from && <p className="mt-2 text-muted">{t('signIn.returnNote')}</p>}
 
       {!devTools ? (
         <p className="mt-4 text-muted">{t('signIn.backendNote')}</p>

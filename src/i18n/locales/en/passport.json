@@ -1,0 +1,87 @@
+{
+  "title": "My passport",
+  "intro": "Your Wasl passport is a keepsake of your journey with Al Dhafra's farms. Stamps are added for you automatically as you scan, follow, order and visit.",
+  "cover": {
+    "brandAr": "وصل الظفرة",
+    "title": "Passport",
+    "tagline": "From the grower's hands to your home",
+    "holder": "Holder",
+    "number": "Passport number"
+  },
+  "details": {
+    "title": "Personal details",
+    "subtitle": "This page belongs to you.",
+    "name": "Name",
+    "number": "Passport number",
+    "email": "Email",
+    "joined": "Member since",
+    "total": "Stamps collected",
+    "breakdown": "Your stamps"
+  },
+  "stamp": {
+    "qr_scan": "Scanned a product",
+    "farm_follow": "Followed a farm",
+    "order_request": "Requested an order",
+    "purchase_completed": "Order completed",
+    "event_attended": "Attended an event",
+    "experience_joined": "Joined an experience",
+    "location_visit": "Visited a farm"
+  },
+  "stamps": {
+    "title": "Stamps",
+    "pageOf": "Page {{n}} of {{total}}",
+    "new": "New",
+    "emptySlot": "Waiting for a stamp"
+  },
+  "book": {
+    "roledescription": "book",
+    "label": "Wasl passport. Use the left and right arrow keys to turn pages.",
+    "cover": "Cover",
+    "details": "Personal details",
+    "stampPage": "Stamp page {{n}}",
+    "pageOf": "Page {{n}} of {{total}}",
+    "previous": "Previous",
+    "next": "Next",
+    "jump": "Pages of the passport",
+    "goTo": "Go to"
+  },
+  "redeem": {
+    "title": "Were you at an event?",
+    "body": "Organisers hand out a short code at each event and experience. Enter it to collect your stamp.",
+    "label": "Event code",
+    "placeholder": "Enter code",
+    "submit": "Collect stamp",
+    "done": "Stamp collected. It's in your passport.",
+    "errors": {
+      "invalid_code": "We don't recognise that code. Check it and try again.",
+      "already_collected": "You've already collected the stamp for this event.",
+      "failed": "We couldn't check the code. Please try again."
+    }
+  },
+  "howTo": {
+    "title": "Start your collection",
+    "body": "A few easy ways to earn your first stamps.",
+    "ways": {
+      "scan": {
+        "title": "Scan a product",
+        "body": "Open a Wasl QR code on a box while signed in.",
+        "cta": "Browse products"
+      },
+      "follow": {
+        "title": "Follow a farm",
+        "body": "One stamp for every farm you follow.",
+        "cta": "Discover farms"
+      },
+      "order": {
+        "title": "Request an order",
+        "body": "Requesting earns a stamp. Collecting your order earns another.",
+        "cta": "Browse products"
+      },
+      "event": {
+        "title": "Join an event",
+        "body": "Attend an event or farm visit and enter its code.",
+        "cta": "See events"
+      }
+    }
+  }
+}

@@ -17,6 +17,7 @@ const PATH: Record<OrderStatus, OrderStatus[]> = {
   pending: ['pending'],
   confirmed: ['pending', 'confirmed'],
   ready: ['pending', 'confirmed', 'ready'],
+  dispatched: ['pending', 'confirmed', 'ready', 'dispatched'],
   completed: ['pending', 'confirmed', 'ready', 'completed'],
   rejected: ['pending', 'rejected'],
   cancelled: ['pending', 'confirmed', 'cancelled'],
